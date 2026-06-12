@@ -1,0 +1,22 @@
+---
+import '../styles/global.css'
+import HeaderComponent from '../components/HeaderComponent.astro'
+import FooterComponent from '../components/FooterComponent.astro'
+
+---
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <meta name="generator" content={Astro.generator} />
+    <title>ManiObrasBM</title>
+</head>
+<body>
+<HeaderComponent />
+<slot />
+<FooterComponent />
+</body>
+</html>
+

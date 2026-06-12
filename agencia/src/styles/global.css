@@ -1,0 +1,15 @@
+/* src/styles/global.css */
+@import "tailwindcss";
+@import '@fontsource/rubik-dirt';
+@import '@fontsource/bebas-neue';
+
+@theme {
+    --font-bebas-neue: 'Bebas Neue', sans-serif;
+    --color-covepa-red: #da291c; /* Rojo vibrante estilo Covepa */
+    --color-covepa-dark: #222222; /* Gris oscuro para textos y contrastes */
+    --color-covepa-light: #f8f9fa; /* Fondo claro */
+    --color-mostaza: #f5c116;
+    --color-magenta: #EC008C;
+    --color-verde: #25D366;
+    --color-verde-hover: #128C7E;
+}

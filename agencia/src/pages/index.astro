@@ -1,0 +1,362 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { Image } from 'astro:assets';
+import casco from '../assets/images/casco.png'
+import herramientas1 from '../assets/images/herramientas.png'
+import herramientas2 from '../assets/images/herramientas2.png'
+---
+
+<Layout>
+    <body class="bg-covepa-light font-sans text-gray-800 antialiased flex flex-col min-h-screen">
+    <div class="bg-covepa-dark text-white text-xs md:text-sm py-2">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-2 text-center md:text-left">
+            <span>📍 Castro y alrededores</span>
+            <span>Si deseas, puedes generar tu solicitud y te contactamos al instante 😊</span>
+        </div>
+    </div>
+
+    <main class="flex-1">
+
+        <section id="inicio" class="scroll-mt-19 py-20 py-16 bg-white border-b border-gray-200">
+            <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-10 px-4 py-12 md:py-20">
+                <div class="flex-1 space-y-6 text-center lg:text-left">
+                    <div class="inline-block bg-red-100 text-covepa-red px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-2">
+                        Atención Local
+                    </div>
+                    <h1 class="font-bebas-neue text-4xl md:text-5xl lg:text-6xl font-extrabold text-covepa-dark leading-tight tracking-tight">
+                        Tu maestro de confianza para <span class="text-magenta">reformas</span>, <span class="text-magenta">obras menores</span> y <span class="text-magenta">mantenimiento.</span>
+                    </h1>
+                    <p class="text-lg md:text-2xl text-gray-600 font-medium leading-relaxed">
+                        Servicios de construcción, eléctricos, mecánicos, gasfitería, mantenimiento o arreglos del hogar
+                    </p>
+                    <div class="pt-4 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#plataforma" class="bg-covepa-red text-white px-8 py-4 rounded font-bold text-lg hover:bg-red-800 transition shadow-lg hover:shadow-xl">Crear Solicitud</a>
+                        <a href="#servicios" class="bg-gray-100 text-covepa-dark border border-gray-300 px-8 py-4 rounded font-bold text-lg hover:bg-gray-200 transition">Ver Servicios</a>
+                    </div>
+                </div>
+
+                <div class="flex-1 w-full flex justify-center lg:justify-end hidden sm:flex">
+                    <div class="w-full max-w-md aspect-square bg-gray-50 rounded-full border-8 border-gray-100 shadow-xl flex items-center justify-center relative overflow-hidden">
+                        <!-- Imagen principal: reemplaza src con tu imagen real -->
+                        <Image
+                                src={casco}
+                                alt="Casco"
+                                class="w-full h-full object-cover object-center absolute inset-0"
+                        />
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="lema" class="scroll-mt-19 py-20 py-16 bg-covepa-light">
+            <div class="max-w-5xl mx-auto px-4 text-center">
+                <p class="text-xl md:text-2xl text-covepa-dark leading-relaxed font-light italic">
+                    "Somos una empresa local especializada en construcción, reparación y mantención de hogares y negocios en la Isla de Chiloé — desde obras gruesas hasta gasfitería, electricidad y más."
+                </p>
+            </div>
+        </section>
+
+        <section id="servicios" class="scroll-mt-34 pt-8 pb-14 bg-white">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="text-center mb-6">
+                    <h2 class="font-bebas-neue text-3xl md:text-4xl font-black text-covepa-dark uppercase tracking-normal mb-4">Nuestros Servicios</h2>
+                    <p class="text-gray-500 max-w-2xl mx-auto text-lg">Soluciones integrales de mantenimiento, reparación e instalación en Castro.</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="servicesGrid">
+
+                    <!-- CONSTRUCCIÓN -->
+                    <a href="#" class="service-item group bg-white border border-gray-100 rounded-2xl p-4 shadow-sm hover:shadow-xl hover:border-magenta transition-all flex flex-col items-center text-center"
+                       data-title="Construcción"
+                       data-desc="Construcción residencial y comercial en Castro. Realizamos desde la estructura base hasta los detalles de terminación, con experiencia en obras gruesas y finas."
+                       data-price="Obras gruesas como: | Construcción de muros y tabiques | Fundaciones y sobrecimientos | Enfierradura y hormigonado | Techumbres y cubiertas | Obras finas como: | Estucado y revestimientos | Instalación de pisos y cerámicas | Molduras y terminaciones interiores | Pintura interior y exterior"
+                       data-image="/images/construccion.jpg"
+                       data-icon="<svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5'><path stroke-linecap='round' stroke-linejoin='round' d='M2 20h20'/><path stroke-linecap='round' stroke-linejoin='round' d='M4 20V10l8-7 8 7v10'/><path stroke-linecap='round' stroke-linejoin='round' d='M9 20v-6h6v6'/><path stroke-linecap='round' stroke-linejoin='round' d='M9 9h.01M15 9h.01'/></svg>">
+                        <div class="w-16 h-16 mt-2 mb-4 rounded-full bg-gray-50 flex items-center justify-center text-magenta group-hover:bg-magenta group-hover:text-white transition-all">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2 20h20"/><path stroke-linecap="round" stroke-linejoin="round" d="M4 20V10l8-7 8 7v10"/><path stroke-linecap="round" stroke-linejoin="round" d="M9 20v-6h6v6"/><path stroke-linecap="round" stroke-linejoin="round" d="M9 9h.01M15 9h.01"/></svg>
+                        </div>
+                        <h3 class="font-bold text-2xl mb-2">Construcción</h3>
+                        <p class="text-base text-gray-500 line-clamp-2">Obras gruesas y finas para proyectos residenciales y comerciales.</p>
+                    </a>
+
+                    <!-- ELECTRICIDAD -->
+                    <a href="#" class="service-item group bg-white border border-gray-100 rounded-2xl p-6 shadow-sm hover:shadow-xl hover:border-magenta transition-all flex flex-col items-center text-center"
+                       data-title="Electricidad"
+                       data-desc="Reparación de enchufes, interruptores, luminarias, y solución a cortocircuitos."
+                       data-price="Instalación varias como focos e iluminaria: $27.500 | Arreglo varios como corto tomacorriente / interruptor: $65.990 | Revisión general red eléctrica hogar: $65.990 | Visita técnica: $27.500 | Revisión de daños y presupuesto"
+                       data-image="/images/enchufe.webp"
+                       data-icon="<svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5'><path stroke-linecap='round' stroke-linejoin='round' d='M13 10V3L4 14h7v7l9-11h-7z'/></svg>">
+                        <div class="w-16 h-16 mb-4 rounded-full bg-gray-50 flex items-center justify-center text-magenta group-hover:bg-magenta group-hover:text-white transition-all">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        </div>
+                        <h3 class="font-bold text-2xl mb-2">Electricidad</h3>
+                        <p class="text-base text-gray-500 line-clamp-2">Reparación de enchufes, interruptores y sistemas eléctricos.</p>
+                    </a>
+
+                    <!-- GASFITERÍA -->
+                    <a href="#" class="service-item group bg-white border border-gray-100 rounded-2xl p-6 shadow-sm hover:shadow-xl hover:border-magenta transition-all flex flex-col items-center text-center"
+                       data-title="Gasfitería"
+                       data-desc="Detección de fugas, destapes de cañerías y reparación de sistemas de agua."
+                       data-price="Instalación varias como grifería lavamanos: $65.990 | Destaponamiento: $65.990 | Sonda eléctrica: $38.500 | Sonda manual: $27.500 | Visita técnica | Revisión de daños y presupuesto"
+                       data-image="/images/Imagen2.jpg"
+                       data-icon="<svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5'><path stroke-linecap='round' stroke-linejoin='round' d='M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z'/></svg>">
+                        <div class="w-16 h-16 mb-4 rounded-full bg-gray-50 flex items-center justify-center text-magenta group-hover:bg-magenta group-hover:text-white transition-all">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+                        </div>
+                        <h3 class="font-bold text-2xl mb-2">Gasfitería</h3>
+                        <p class="text-base text-gray-500 line-clamp-2">Detección de fugas y reparación de tuberías.</p>
+                    </a>
+
+                    <!-- INSTALACIONES -->
+                    <a href="#" class="service-item group bg-white border border-gray-100 rounded-2xl p-6 shadow-sm hover:shadow-xl hover:border-magenta transition-all flex flex-col items-center text-center"
+                       data-title="Instalaciones"
+                       data-desc="Montaje de soportes TV, cortinas, repisas y armado de muebles del hogar."
+                       data-price="Instalaciones varias: $49.500 | Cerradura de seguridad y digital: $27.500 | Visita técnica | Revisión de daños y presupuesto"
+                       data-image="/images/Imagen4.jpg"
+                       data-icon="<svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5'><rect x='3' y='10' width='18' height='8' rx='1'/><path stroke-linecap='round' stroke-linejoin='round' d='M6 18v2M18 18v2M3 14h18M7 10V7a1 1 0 011-1h8a1 1 0 011 1v3'/></svg>">
+                        <div class="w-16 h-16 mb-4 rounded-full bg-gray-50 flex items-center justify-center text-magenta group-hover:bg-magenta group-hover:text-white transition-all">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="10" width="18" height="8" rx="1"/><path stroke-linecap="round" stroke-linejoin="round" d="M6 18v2M18 18v2M3 14h18M7 10V7a1 1 0 011-1h8a1 1 0 011 1v3"/></svg>
+                        </div>
+                        <h3 class="font-bold text-2xl mb-2">Instalaciones</h3>
+                        <p class="text-base text-gray-500 line-clamp-2">Montaje profesional de soportes, muebles y cortinas.</p>
+                    </a>
+
+
+
+                    <!-- GAS -->
+                    <a href="#" class="service-item group bg-white border border-gray-100 rounded-2xl p-6 shadow-sm hover:shadow-xl hover:border-magenta transition-all flex flex-col items-center text-center"
+                       data-title="Gas"
+                       data-desc="Instalación y mantención de calefonts, encimeras y hornos a gas por especialistas."
+                       data-price="Instalaciones varias: $87.990 | Visita técnica: $27.500 | Revisión de daños y cotización"
+                       data-image="/images/Imagen5.jpg"
+                       data-icon="<svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5'><path stroke-linecap='round' stroke-linejoin='round' d='M15.362 5.214A8.252 8.252 0 0112 21 8.25 8.25 0 016.038 7.048 8.287 8.287 0 009 9.6a8.983 8.983 0 013.361-6.866 8.21 8.21 0 003 2.48z'/></svg>">
+                        <div class="w-16 h-16 mb-4 rounded-full bg-gray-50 flex items-center justify-center text-magenta group-hover:bg-magenta group-hover:text-white transition-all">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.362 5.214A8.252 8.252 0 0112 21 8.25 8.25 0 016.038 7.048 8.287 8.287 0 009 9.6a8.983 8.983 0 013.361-6.866 8.21 8.21 0 003 2.48z"/></svg>
+                        </div>
+                        <h3 class="font-bold text-2xl mb-2">Gas</h3>
+                        <p class="text-base text-gray-500 line-clamp-2">Instalación y mantención de sistemas a gas certificados.</p>
+                    </a>
+
+                    <!-- MAESTRO -->
+                    <a href="#" class="service-item group bg-white border border-gray-100 rounded-2xl p-6 shadow-sm hover:shadow-xl hover:border-magenta transition-all flex flex-col items-center text-center"
+                       data-title="Maestro"
+                       data-desc="Reparaciones menores, instalaciones y mantenimiento preventivo por jornadas."
+                       data-price="Jornada completa: $85.000 | Media jornada: $49.500 | Reparaciones e instalaciones menores en el hogar"
+                       data-image="/images/Imagen6.jpg"
+                       data-icon="<svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5'><path stroke-linecap='round' stroke-linejoin='round' d='M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0'/></svg>">
+                        <div class="w-16 h-16 mb-4 rounded-full bg-gray-50 flex items-center justify-center text-magenta group-hover:bg-magenta group-hover:text-white transition-all">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0"/></svg>
+                        </div>
+                        <h3 class="font-bold text-2xl mb-2">Maestro</h3>
+                        <p class="text-base text-gray-500 line-clamp-2">Servicio técnico por jornadas para reparaciones generales.</p>
+                    </a>
+
+                    <!-- LIMPIEZA CANALETA -->
+                    <a href="#" class="service-item group bg-white border border-gray-100 rounded-2xl p-6 shadow-sm hover:shadow-xl hover:border-magenta transition-all flex flex-col items-center text-center"
+                       data-title="Limpieza Canaleta"
+                       data-desc="Limpieza técnica de canaletas y techumbres preventivas."
+                       data-price="Limpieza de canaletas"
+                       data-image="/images/Imagen10.jpg"
+                       data-icon="<svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5'><path stroke-linecap='round' stroke-linejoin='round' d='M3 12L12 4l9 8'/><path stroke-linecap='round' stroke-linejoin='round' d='M5 10v9a1 1 0 001 1h4v-5h4v5h4a1 1 0 001-1v-9'/><path fill='currentColor' stroke='none' d='M12 12 C12 12 9.5 15.5 9.5 17 a2.5 2.5 0 0 0 5 0 C14.5 15.5 12 12 12 12z'/></svg>">
+                        <div class="w-16 h-16 mb-4 rounded-full bg-gray-50 flex items-center justify-center text-magenta group-hover:bg-magenta group-hover:text-white transition-all">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12L12 4l9 8"/><path stroke-linecap="round" stroke-linejoin="round" d="M5 10v9a1 1 0 001 1h4v-5h4v5h4a1 1 0 001-1v-9"/><path fill="currentColor" stroke="none" d="M12 12 C12 12 9.5 15.5 9.5 17 a2.5 2.5 0 0 0 5 0 C14.5 15.5 12 12 12 12z"/></svg>
+                        </div>
+                        <h3 class="font-bold text-2xl mb-2">Limpieza Canaleta</h3>
+                        <p class="text-base text-gray-500 line-clamp-2">Limpieza profesional de canaletas y techumbres.</p>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- NOSOTROS -->
+        <section id="nosotros" class="scroll-mt-22 py-20 bg-covepa-light border-t border-gray-200 border-b border-gray-100">
+            <div class="max-w-7xl mx-auto px-4">
+
+                <div class="text-center mb-16">
+                    <div class="inline-block bg-red-100 text-covepa-red px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-4">
+                        Conoce nuestra empresa
+                    </div>
+                    <h2 class="font-bebas-neue text-3xl md:text-4xl font-black text-covepa-dark uppercase tracking-normal mb-4">Sobre Nosotros</h2>
+
+                    <!-- Fila con imágenes a los lados -->
+                    <div class="flex items-center gap-6 mx-auto">
+                        <div class="w-85 hidden lg:block shrink-0 overflow-hidden">
+                            <img src={herramientas1.src} alt="Imagen izquierda" class="w-full h-full object-cover" />
+                        </div>
+                        <p class="text-gray-500 text-xl leading-relaxed">
+                            En ManiObras tenemos experiencia en la logística de servicios en los que buscamos la asistencia a hogares y empresas, dedicándonos a ofrecer soluciones integrales en áreas como gasfitería, electricidad, obras menores, entre otros.
+                        </p>
+                        <div class="w-85 hidden lg:block shrink-0 overflow-hidden">
+                            <img src={herramientas2.src} alt="Imagen derecha" class="w-full h-full" />
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start mb-20">
+                    <div class="space-y-6">
+                        <p class="text-gray-600 leading-relaxed text-lg">
+                            Contamos con una red propia de técnicos especializados, garantizamos instalaciones y reparaciones rápidas, seguras y confiables, mejorando así la calidad de vida en nuestra querida Isla de Chiloé, asegurando el bienestar y el óptimo funcionamiento de cada espacio en el que trabajamos.
+                        </p>
+                        <div class="border-l-4 border-covepa-red pl-6 py-2">
+                            <p class="text-base font-bold text-gray-400 uppercase tracking-widest mb-2">Nuestra Misión</p>
+                            <p class="text-gray-700 leading-relaxed text-lg">
+                                Mejorar la calidad de vida de nuestros clientes en Castro y alrededores, ofreciendo soluciones integrales, rápidas, seguras y confiables en instalaciones, reparaciones y mantenimientos, garantizando el bienestar y la óptima operatividad de sus hogares y empresas.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 grid-cols-3 gap-4">
+                        <div class="bg-covepa-light rounded-2xl p-6 text-center">
+                            <div class="w-22 h-22 mx-auto mb-3 rounded-full bg-white flex items-center justify-center text-magenta shadow-sm">
+                                <svg class="w-14 h-14" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            </div>
+                            <h4 class="font-bold text-covepa-dark text-lg mb-1">Calidad</h4>
+                            <p class="text-sm text-gray-500 leading-relaxed">Altos estándares de excelencia en cada servicio.</p>
+                        </div>
+                        <div class="bg-covepa-light rounded-2xl p-6 text-center">
+                            <div class="w-22 h-22 mx-auto mb-3 rounded-full bg-white flex items-center justify-center text-magenta shadow-sm">
+                                <svg class="w-14 h-14" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0"/></svg>
+                            </div>
+                            <h4 class="font-bold text-covepa-dark text-lg mb-1">Orientación</h4>
+                            <p class="text-sm text-gray-500 leading-relaxed">Nuestros clientes son el centro de todo lo que hacemos.</p>
+                        </div>
+                        <div class="bg-covepa-light rounded-2xl p-6 text-center">
+                            <div class="w-22 h-22 mx-auto mb-3 rounded-full bg-white flex items-center justify-center text-magenta shadow-sm">
+                                <svg class="w-14 h-14" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18v-5.25m0 0a6.01 6.01 0 001.5-.189m-1.5.189a6.01 6.01 0 01-1.5-.189m3.75 7.478a12.06 12.06 0 01-4.5 0m3.75 2.383a14.406 14.406 0 01-3 0M14.25 18v-.192c0-.983.658-1.823 1.508-2.316a7.5 7.5 0 10-7.517 0c.85.493 1.509 1.333 1.509 2.316V18"/></svg>
+                            </div>
+                            <h4 class="font-bold text-covepa-dark text-lg mb-1">Innovación</h4>
+                            <p class="text-sm text-gray-500 leading-relaxed">Buscamos mejorar y adaptarnos constantemente.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </section>
+
+        <section id="plataforma" class="scroll-mt-21 py-20 py-16 bg-white border-t border-gray-200">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col lg:flex-row border border-gray-100">
+
+                    <div class="bg-covepa-dark text-white p-10 lg:p-16 lg:w-1/2 flex flex-col justify-center">
+                        <h2 class="font-bebas-neue text-5xl font-extrabold mb-6 tracking-normal">Nuestra Plataforma de Cotización</h2>
+                        <p class="text-gray-300 text-2xl mb-6 leading-relaxed">
+                            Puedes realizar el presupuesto que más se adecue a tus necesidades con nuestros expertos locales a través de nuestra página web.
+                        </p>
+                        <p class="text-gray-300 text-xl mb-8 leading-relaxed border-l-4 border-covepa-red pl-4">
+                            Puedes contratar a un técnico directamente y comparar múltiples presupuestos acordes.
+                        </p>
+                    </div>
+
+                    <div class="p-10 lg:p-16 lg:w-1/2">
+                        <h3 class="font-bebas-neue text-4xl font-bold tracking-wide text-covepa-dark mb-2">Cuéntanos tu problema:</h3>
+                        <p class="text-gray-500 mb-8 text-lg">
+                            Selecciona el servicio que necesitas y cuéntanos los detalles para conectarte con el técnico adecuado.
+                        </p>
+
+                        <form id="cotizacion-form" class="space-y-6">
+                            <div>
+                                <label for="servicio-select" class="block text-base font-semibold text-gray-700 mb-2">Selecciona el área de tu problema</label>
+                                <div class="relative">
+                                    <select id="servicio-select" name="servicio" class="w-full appearance-none border-2 border-gray-200 rounded-lg px-4 py-3 pr-10 focus:outline-none focus:border-covepa-red focus:ring-1 focus:ring-covepa-red transition-colors text-sm text-gray-700 bg-white cursor-pointer">
+                                        <option value="" disabled selected>— Elige un servicio —</option>
+                                        <option value="Electricidad">Electricidad</option>
+                                        <option value="Gasfitería">Gasfitería</option>
+                                        <option value="Instalaciones">Instalaciones</option>
+                                        <option value="Construcción">Construcción</option>
+                                        <option value="Gas">Gas</option>
+                                        <option value="Maestro">Maestro</option>
+                                        <option value="Obras o Reformas">Obras o Reformas</option>
+                                        <option value="Limpieza Canaleta">Limpieza Canaleta</option>
+                                    </select>
+                                    <div class="pointer-events-none absolute inset-y-0 right-3 flex items-center">
+                                        <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                                    </div>
+                                </div>
+                                <p id="error-servicio" class="hidden text-xs text-red-500 mt-1">Por favor selecciona un servicio.</p>
+                            </div>
+
+                            <div>
+                                <label class="block text-base font-semibold text-gray-700 mb-2">Detalles Adicionales</label>
+                                <textarea id="cotizacion-detalles" rows="4" class="w-full border-2 border-gray-200 rounded-lg p-4 focus:outline-none focus:border-covepa-red focus:ring-1 focus:ring-covepa-red transition-colors text-base" placeholder="Ej: Fuga de agua en la tubería del baño..."></textarea>
+                                <p id="error-detalles" class="hidden text-xs text-red-500 mt-1">Por favor describe tu problema.</p>
+                            </div>
+
+                            <button type="button" id="btn-cotizar" class="w-full bg-verde text-white py-4 rounded-lg font-black text-lg hover:bg-verde-hover transition shadow-md uppercase tracking-wider flex items-center justify-center gap-3 cursor-pointer">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                Solicitar por WhatsApp
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <div id="serviceModal" class="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 z-50 opacity-0 invisible pointer-events-none transition-all duration-300">
+            <div id="modalContent" class="bg-white text-gray-800 rounded-2xl shadow-2xl w-full max-w-2xl max-h-[90vh] overflow-y-auto relative transform scale-95 transition-transform duration-300 border-t-8 border-covepa-red">
+
+                <button id="closeModalButton" class="absolute top-4 right-4 text-gray-400 hover:text-covepa-red bg-gray-100 hover:bg-red-50 p-2 rounded-full transition-colors duration-200 cursor-pointer z-10">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+
+                <div class="p-8 md:p-10 flex flex-col gap-6">
+
+                    <div class="flex items-center gap-4 pb-6 border-b border-gray-100">
+                        <div id="modal-icon-container" class="w-16 h-16 bg-red-50 text-covepa-red rounded-xl flex items-center justify-center flex-shrink-0"></div>
+                        <div>
+                            <span class="text-xs font-bold text-gray-500 uppercase tracking-widest">Detalle del Servicio</span>
+                            <h2 id="modal-service-title" class="text-3xl font-black leading-tight text-covepa-dark mt-1"></h2>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-lg font-bold text-gray-800 mb-3 flex items-center gap-2">
+                            <svg class="w-5 h-5 text-covepa-red" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            ¿En qué consiste?
+                        </h3>
+                        <p id="modal-service-desc" class="text-gray-600 leading-relaxed text-[15px]"></p>
+                    </div>
+
+                    <div id="modal-services-section" class="hidden">
+                        <h3 class="text-sm font-bold text-gray-800 mb-3 uppercase tracking-wider flex items-center gap-2">
+                            <svg class="w-5 h-5 text-covepa-red" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path></svg>
+                            Servicios incluidos
+                        </h3>
+                        <ul id="modal-service-list" class="space-y-2"></ul>
+                    </div>
+
+                    <div class="bg-gray-50 p-6 rounded-xl border border-gray-200">
+                        <h3 class="text-sm font-bold text-gray-800 mb-4 uppercase tracking-wider flex items-center gap-2">
+                            <svg class="w-5 h-5 text-covepa-red" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path></svg>
+                            Servicios referenciales
+                        </h3>
+                        <div class="flex gap-4 items-stretch">
+                            <ul id="modal-service-prices" class="flex-1 flex flex-col gap-1"></ul>
+                            <div id="modal-image-container" class="hidden w-44 flex-shrink-0 rounded-xl overflow-hidden bg-gray-200 self-stretch">
+                                <img id="modal-service-image" src="" alt="" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                        <p class="text-[11px] text-gray-400 mt-4 italic">* El precio final puede variar según evaluación técnica en terreno.</p>
+                    </div>
+
+                    <div class="mt-4 pt-4 border-t border-gray-100 text-center">
+                        <a href="#plataforma" onclick="document.getElementById('closeModalButton').click();" class="inline-block bg-covepa-dark text-white px-8 py-4 rounded-lg font-bold text-[15px] hover:bg-black transition-colors w-full md:w-auto">
+                            Agendar este servicio ahora
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script is:inline src="/js/modal.js"></script>
+    <script is:inline src="/js/cotizacion.js"></script>
+    <script is:inline src="/js/smooth.js"></script>
+
+    </body>
+</Layout>
